@@ -1,0 +1,41 @@
+{
+  "name": "SyncLog",
+  "type": "object",
+  "properties": {
+    "sync_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the sync was performed"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "failed",
+        "partial"
+      ],
+      "description": "Sync status"
+    },
+    "period": {
+      "type": "string",
+      "description": "Reporting period (e.g. March 2026)"
+    },
+    "stats_snapshot": {
+      "type": "object",
+      "description": "Snapshot of stats sent"
+    },
+    "response_code": {
+      "type": "number",
+      "description": "HTTP response code from hub"
+    },
+    "error_message": {
+      "type": "string",
+      "description": "Error details if failed"
+    }
+  },
+  "required": [
+    "sync_date",
+    "status",
+    "period"
+  ]
+}

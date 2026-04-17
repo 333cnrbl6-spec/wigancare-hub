@@ -1,0 +1,89 @@
+{
+  "name": "Job",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Job title/description"
+    },
+    "client_id": {
+      "type": "string",
+      "description": "Associated client ID"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client name"
+    },
+    "volunteer_id": {
+      "type": "string",
+      "description": "Assigned volunteer ID"
+    },
+    "volunteer_name": {
+      "type": "string",
+      "description": "Volunteer name"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "befriending",
+        "transport",
+        "shopping",
+        "gardening",
+        "digital_support",
+        "form_filling",
+        "handyperson",
+        "welfare_check",
+        "home_visit",
+        "phone_call",
+        "other"
+      ],
+      "description": "Type of job"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "assigned",
+        "in_progress",
+        "completed",
+        "cancelled"
+      ],
+      "default": "pending",
+      "description": "Job status"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "urgent"
+      ],
+      "default": "medium",
+      "description": "Priority level"
+    },
+    "scheduled_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Scheduled date"
+    },
+    "completed_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Completion date"
+    },
+    "duration_hours": {
+      "type": "number",
+      "description": "Duration in hours"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Job notes"
+    }
+  },
+  "required": [
+    "title",
+    "type",
+    "status"
+  ]
+}

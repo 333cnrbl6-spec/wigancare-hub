@@ -1,0 +1,70 @@
+{
+  "name": "Grant",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Grant or benefit name"
+    },
+    "client_id": {
+      "type": "string",
+      "description": "Client ID"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "Client name"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "attendance_allowance",
+        "pension_credit",
+        "council_tax_reduction",
+        "winter_fuel",
+        "household_support",
+        "benevolent_fund",
+        "carers_allowance",
+        "pip",
+        "blue_badge",
+        "other"
+      ],
+      "description": "Type of grant/benefit"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Amount in GBP"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "applied",
+        "approved",
+        "rejected",
+        "pending_info",
+        "awarded",
+        "closed"
+      ],
+      "default": "applied",
+      "description": "Application status"
+    },
+    "date_applied": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of application"
+    },
+    "date_resolved": {
+      "type": "string",
+      "format": "date",
+      "description": "Date resolved"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "title",
+    "type",
+    "status"
+  ]
+}

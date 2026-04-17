@@ -1,0 +1,84 @@
+{
+  "name": "Session",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Session/group name"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "social_group",
+        "exercise_class",
+        "digital_skills",
+        "lunch_club",
+        "craft_group",
+        "walking_group",
+        "coffee_morning",
+        "information_session",
+        "support_group",
+        "other"
+      ],
+      "description": "Type of session"
+    },
+    "venue": {
+      "type": "string",
+      "description": "Venue name"
+    },
+    "address": {
+      "type": "string",
+      "description": "Venue address"
+    },
+    "day_of_week": {
+      "type": "string",
+      "enum": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "description": "Day of the week"
+    },
+    "time": {
+      "type": "string",
+      "description": "Session time (e.g. 10:00-12:00)"
+    },
+    "capacity": {
+      "type": "number",
+      "description": "Maximum capacity"
+    },
+    "attendees_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Current number of regular attendees"
+    },
+    "leader": {
+      "type": "string",
+      "description": "Session leader name"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "paused",
+        "cancelled",
+        "full"
+      ],
+      "default": "active",
+      "description": "Session status"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "name",
+    "type",
+    "status"
+  ]
+}

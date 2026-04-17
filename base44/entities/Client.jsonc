@@ -1,0 +1,80 @@
+{
+  "name": "Client",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Client full name"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of birth"
+    },
+    "age": {
+      "type": "number",
+      "description": "Client age"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "address": {
+      "type": "string",
+      "description": "Home address"
+    },
+    "postcode": {
+      "type": "string",
+      "description": "Postcode (WN1-WN8)"
+    },
+    "referral_source": {
+      "type": "string",
+      "enum": [
+        "self_referral",
+        "gp",
+        "social_services",
+        "family",
+        "hospital",
+        "other_charity",
+        "council",
+        "other"
+      ],
+      "description": "How the client was referred"
+    },
+    "needs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Support needs"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive",
+        "waiting_list",
+        "discharged"
+      ],
+      "default": "active",
+      "description": "Client status"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    },
+    "emergency_contact": {
+      "type": "string",
+      "description": "Emergency contact name and number"
+    }
+  },
+  "required": [
+    "full_name",
+    "postcode",
+    "status"
+  ]
+}

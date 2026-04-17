@@ -1,0 +1,81 @@
+{
+  "name": "Volunteer",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Volunteer full name"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "address": {
+      "type": "string",
+      "description": "Home address"
+    },
+    "postcode": {
+      "type": "string",
+      "description": "Postcode"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "befriender",
+        "driver",
+        "digital_champion",
+        "activity_leader",
+        "admin_support",
+        "fundraiser",
+        "gardener",
+        "shopping_helper",
+        "general"
+      ],
+      "description": "Volunteer role"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive",
+        "onboarding",
+        "on_leave"
+      ],
+      "default": "active",
+      "description": "Volunteer status"
+    },
+    "dbs_checked": {
+      "type": "boolean",
+      "default": false,
+      "description": "DBS check completed"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date started volunteering"
+    },
+    "hours_this_month": {
+      "type": "number",
+      "default": 0,
+      "description": "Hours volunteered this month"
+    },
+    "total_hours": {
+      "type": "number",
+      "default": 0,
+      "description": "Total hours volunteered"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "full_name",
+    "role",
+    "status"
+  ]
+}
